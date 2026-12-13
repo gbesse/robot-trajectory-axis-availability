@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Compter les axes disponibles sans imputer les capteurs manquants', 'en': 'Count available axes without imputing missing sensors', 'es': 'Contar ejes disponibles sin imputar sensores faltantes'}
